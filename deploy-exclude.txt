@@ -1,0 +1,15 @@
+.env
+vendor
+.git
+node_modules
+docker
+docker-compose.yml
+Dockerfile
+vite.config.js
+package*.json
+pnpm-lock.yaml
+yarn.lock
+storage/app/public/**
+storage/framework/*
+storage/logs/*
+.DS_Store
